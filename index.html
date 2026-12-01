@@ -1,0 +1,2423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevHub | Universo da Programação</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Dev<span>Hub</span>
+            </a>
+
+           
+<nav class="main-nav">
+
+    <a href="#inicio" class="nav-link">Início</a>
+
+    <div class="nav-dropdown">
+        <button class="nav-dropdown-btn">
+            Aprender ▾
+        </button>
+        <div class="nav-dropdown-content">
+            <a href="#cursos">📚 Cursos</a>
+            <a href="#glossario">📖 Glossário</a>
+            <a href="#envio-projetos">Envio de projetos</a>
+            <a href="#flashcards">🗂️ Flashcards</a>
+            <a href="#tutor-programacao">Tutor de programação</a>
+            <a href="#salas-estudo">👥 Sala de estudos</a>
+        </div>
+    </div>
+
+    <div class="nav-dropdown">
+        <button class="nav-dropdown-btn">
+            Praticar ▾
+        </button>
+        <div class="nav-dropdown-content">
+            <a href="#desafios">🎯 Desafios</a>
+            <a href="#desafio-dia">🔥 Desafio do Dia</a>
+            <a href="#encontre-erro">🧩 Encontre o erro</a>
+            <a href="#batalha">⚔️ Batalha de conhecimentos</a>
+            <a href="#editor">💻 Editor de código</a>
+        </div>
+    </div>
+
+    <div class="nav-dropdown">
+        <button class="nav-dropdown-btn">
+            Comunidade ▾
+        </button>
+        <div class="nav-dropdown-content">
+            <a href="#comunidade">🌐 Comunidade DevHub</a>
+            <a href="#projetos">🚀 Projetos</a>
+        </div>
+    </div>
+
+    <div class="nav-dropdown">
+        <button class="nav-dropdown-btn">
+            Desempenho ▾
+        </button>
+        <div class="nav-dropdown-content">
+            <a href="#progresso">📈 Meu progresso</a>
+            <a href="#estatisticas">📊 Estatísticas</a>
+            <a href="#ranking">🏆 Ranking</a>
+        </div>
+    </div>
+
+    <a href="#perfil" class="nav-link">Meu perfil</a>
+
+</nav>
+
+            <div class="search-box">
+    <span>⌕</span>
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Pesquisar conteúdos..."
+        aria-label="Pesquisar conteúdos"
+    >
+</div>
+
+            <a href="#cursos" class="btn-header">
+                Começar agora
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- INÍCIO -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-glow"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="tag">
+                        <span class="status-dot"></span>
+                        SEU UNIVERSO DE TECNOLOGIA
+                    </span>
+
+                    <h1>
+                        Transforme sua curiosidade em
+                        <span>conhecimento.</span>
+                    </h1>
+
+                    <p>
+                        Aprenda programação, explore novas tecnologias
+                        e desenvolva habilidades para construir o futuro
+                        da tecnologia.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#cursos" class="btn-primary">
+                            Explorar conteúdos →
+                        </a>
+
+                        <a href="#desafios" class="btn-secondary">
+                            Ver desafios
+                        </a>
+
+                    </div>
+
+                    <div class="hero-stats">
+
+                        <div>
+                            <strong>05+</strong>
+                            <small>Áreas de estudo</small>
+                        </div>
+
+                        <div>
+                            <strong>100%</strong>
+                            <small>Foco no aprendizado</small>
+                        </div>
+
+                        <div>
+                            <strong>∞</strong>
+                            <small>Possibilidades</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-card">
+
+                    <div class="code-window">
+
+                        <div class="window-top">
+
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span>hello-world.js</span>
+
+                        </div>
+
+                        <div class="code-content">
+
+                            <p><span class="purple">const</span> developer = {</p>
+
+                            <p class="indent">
+                                name: <span class="green">'Você'</span>,
+                            </p>
+
+                            <p class="indent">
+                                passion: <span class="green">'Tecnologia'</span>,
+                            </p>
+
+                            <p class="indent">
+                                skills: [
+                            </p>
+
+                            <p class="indent2">
+                                <span class="orange">'HTML'</span>,
+                            </p>
+
+                            <p class="indent2">
+                                <span class="orange">'CSS'</span>,
+                            </p>
+
+                            <p class="indent2">
+                                <span class="orange">'JavaScript'</span>
+                            </p>
+
+                            <p class="indent">]</p>
+
+                            <p>};</p>
+
+                            <br>
+
+                            <p>
+                                <span class="purple">console</span>.log(
+                            </p>
+
+                            <p class="indent">
+                                <span class="green">'Bem-vindo ao DevHub!'</span>
+                            </p>
+
+                            <p>);</p>
+
+                            <div class="terminal-result">
+                                <span>✓</span> Bem-vindo ao DevHub!
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="floating-label">
+                        <span>✦</span> Aprenda. Pratique. Evolua.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREAS DE ESTUDO -->
+
+        <section class="section" id="cursos">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">APRENDA NO SEU RITMO</span>
+                        <h2>Explore as áreas de tecnologia</h2>
+
+                        <p>
+                            Descubra conteúdos essenciais para sua
+                            jornada no Desenvolvimento de Sistemas.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="courses-grid">
+
+                    <article class="course-card">
+
+                        <div class="course-icon html-icon">5</div>
+
+                        <span class="course-level">DESENVOLVIMENTO WEB</span>
+
+                        <h3>HTML5</h3>
+
+                        <p>
+                            Aprenda a estruturar páginas e criar
+                            a base de sites modernos.
+                        </p>
+
+                        <a href="#glossario">Explorar conteúdo →</a>
+
+                    </article>
+
+
+                    <article class="course-card">
+
+                        <div class="course-icon css-icon">✳</div>
+
+                        <span class="course-level">DESIGN WEB</span>
+
+                        <h3>CSS3</h3>
+
+                        <p>
+                            Desenvolva layouts, cores, animações
+                            e interfaces responsivas.
+                        </p>
+
+                        <a href="#glossario">Explorar conteúdo →</a>
+
+                    </article>
+
+
+                    <article class="course-card">
+
+                        <div class="course-icon js-icon">JS</div>
+
+                        <span class="course-level">PROGRAMAÇÃO</span>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Crie interações e funcionalidades
+                            para seus projetos.
+                        </p>
+
+                        <a href="#glossario">Explorar conteúdo →</a>
+
+                    </article>
+
+
+                    <article class="course-card">
+
+                        <div class="course-icon python-icon">Py</div>
+
+                        <span class="course-level">LÓGICA E PROGRAMAÇÃO</span>
+
+                        <h3>Python</h3>
+
+                        <p>
+                            Desenvolva sua lógica e aprenda
+                            a construir programas.
+                        </p>
+
+                        <a href="#glossario">Explorar conteúdo →</a>
+
+                    </article>
+
+
+                    <article class="course-card">
+
+                        <div class="course-icon sql-icon">DB</div>
+
+                        <span class="course-level">BANCO DE DADOS</span>
+
+                        <h3>SQL</h3>
+
+                        <p>
+                            Aprenda a criar tabelas, consultar
+                            e organizar informações.
+                        </p>
+
+                        <a href="#glossario">Explorar conteúdo →</a>
+
+                    </article>
+
+
+                    <article class="course-card more-card">
+
+                        <div class="course-icon more-icon">+</div>
+
+                        <span class="course-level">NOVAS POSSIBILIDADES</span>
+
+                        <h3>Continue evoluindo</h3>
+
+                        <p>
+                            Explore diferentes tecnologias
+                            e amplie seus conhecimentos.
+                        </p>
+
+                        <a href="#projetos">Ver projetos →</a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- MEU PROGRESSO -->
+
+<section class="section progress-section" id="progresso">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">ACOMPANHE SUA EVOLUÇÃO</span>
+                <h2>Meu progresso</h2>
+                <p>Veja suas conquistas e acompanhe sua jornada no DevHub.</p>
+            </div>
+        </div>
+
+        <div class="progress-dashboard">
+
+            <div class="progress-main">
+
+                <span class="progress-label">PROGRESSO GERAL</span>
+
+                <div class="progress-number">
+                    <strong id="progressPercent">0%</strong>
+                    <span>concluído</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="progressMessage">
+                    Comece seus estudos e registre suas conquistas!
+                </p>
+
+            </div>
+
+            <div class="progress-stats">
+
+                <div class="progress-stat">
+                    <span>📚</span>
+                    <strong id="coursesDone">0/5</strong>
+                    <small>Cursos concluídos</small>
+                </div>
+
+                <div class="progress-stat">
+                    <span>🏆</span>
+                    <strong id="quizScore">0/10</strong>
+                    <small>Última pontuação no quiz</small>
+                </div>
+
+                <div class="progress-stat">
+                    <span>✅</span>
+                    <strong id="activitiesDone">0</strong>
+                    <small>Atividades concluídas</small>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-courses">
+
+            <h3>Minha jornada de aprendizagem</h3>
+
+            <p>Marque os conteúdos que você já estudou.</p>
+
+            <div class="progress-course-list">
+
+                <div class="progress-course">
+                    <div>
+                        <strong>HTML5</strong>
+                        <small>Estrutura de páginas web</small>
+                    </div>
+                    <button onclick="concluirCurso('html')"
+                        id="btn-html">Concluir</button>
+                </div>
+
+                <div class="progress-course">
+                    <div>
+                        <strong>CSS3</strong>
+                        <small>Estilização de páginas</small>
+                    </div>
+                    <button onclick="concluirCurso('css')"
+                        id="btn-css">Concluir</button>
+                </div>
+
+                <div class="progress-course">
+                    <div>
+                        <strong>JavaScript</strong>
+                        <small>Interatividade e programação</small>
+                    </div>
+                    <button onclick="concluirCurso('javascript')"
+                        id="btn-javascript">Concluir</button>
+                </div>
+
+                <div class="progress-course">
+                    <div>
+                        <strong>Python</strong>
+                        <small>Lógica de programação</small>
+                    </div>
+                    <button onclick="concluirCurso('python')"
+                        id="btn-python">Concluir</button>
+                </div>
+
+                <div class="progress-course">
+                    <div>
+                        <strong>SQL</strong>
+                        <small>Banco de dados</small>
+                    </div>
+                    <button onclick="concluirCurso('sql')"
+                        id="btn-sql">Concluir</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- DESAFIOS -->
+
+        <section class="section challenges-section" id="desafios">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-tag">COLOQUE EM PRÁTICA</span>
+
+                        <h2>Desafie seus conhecimentos</h2>
+
+                        <p>
+                            Teste o que você aprendeu com atividades
+                            de programação e tecnologia.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="challenges-grid">
+
+                    <article class="challenge-card">
+
+                        <span class="challenge-number">01</span>
+
+                        <span class="challenge-category">LÓGICA</span>
+
+                        <h3>Desafio de programação</h3>
+
+                        <p>
+                            Resolva questões envolvendo lógica
+                            e raciocínio computacional.
+                        </p>
+
+                        <a href="#quiz">Iniciar desafio →</a>
+
+                    </article>
+
+
+                    <article class="challenge-card">
+
+                        <span class="challenge-number">02</span>
+
+                        <span class="challenge-category">BANCO DE DADOS</span>
+
+                        <h3>Teste seus conhecimentos em SQL</h3>
+
+                        <p>
+                            Descubra se você conhece os principais
+                            comandos de banco de dados.
+                        </p>
+
+                        <a href="#quiz">Iniciar desafio →</a>
+
+                    </article>
+
+
+                    <article class="challenge-card">
+
+                        <span class="challenge-number">03</span>
+
+                        <span class="challenge-category">DESENVOLVIMENTO WEB</span>
+
+                        <h3>Quiz de tecnologia</h3>
+
+                        <p>
+                            Responda perguntas sobre HTML,
+                            CSS e JavaScript.
+                        </p>
+
+                        <a href="#quiz">Iniciar desafio →</a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ -->
+
+        <section class="section" id="quiz">
+
+            <div class="container">
+
+                <div class="quiz-box">
+
+                    <div class="quiz-info">
+
+                        <span class="section-tag">TESTE SEU CONHECIMENTO</span>
+
+                        <h2>Você conhece tecnologia?</h2>
+
+                        <p>
+                            Responda ao nosso quiz e descubra
+                            quanto você sabe sobre Desenvolvimento
+                            de Sistemas.
+                        </p>
+
+                        <button class="btn-primary" onclick="iniciarQuiz()">
+                            Começar quiz →
+                        </button>
+
+                    </div>
+
+                    <div class="quiz-symbol">
+                        &lt;?&gt;
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
+<!-- GLOSSÁRIO DE TECNOLOGIA -->
+<section class="section glossary-section" id="glossario">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">DICIONÁRIO TECNOLÓGICO</span>
+                <h2>Glossário de Tecnologia</h2>
+                <p>
+                    Explore os principais conceitos da programação,
+                    entenda como funcionam e amplie seus conhecimentos.
+                </p>
+            </div>
+        </div>
+
+        <div class="glossary-intro">
+            <div>
+                <span>📚</span>
+                <h3>Aprenda um novo conceito</h3>
+                <p>
+                    Conheça termos essenciais utilizados no desenvolvimento
+                    de sistemas, desde a criação de interfaces até o
+                    gerenciamento de bancos de dados.
+                </p>
+            </div>
+            <div class="glossary-total">
+                <strong>12</strong>
+                <span>conceitos disponíveis</span>
+            </div>
+        </div>
+
+        <div class="glossary-grid">
+
+            <article class="glossary-card">
+                <span class="glossary-number">01</span>
+                <span class="glossary-category">DESENVOLVIMENTO</span>
+                <h3>Frontend</h3>
+                <p>
+                    Parte de um sistema responsável pela interface visual
+                    e pela interação com o usuário.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>HTML, CSS e JavaScript</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">02</span>
+                <span class="glossary-category">DESENVOLVIMENTO</span>
+                <h3>Backend</h3>
+                <p>
+                    Parte responsável pelo processamento das informações,
+                    regras de negócio e funcionamento do sistema.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>Node.js e Python</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">03</span>
+                <span class="glossary-category">INTEGRAÇÃO</span>
+                <h3>API</h3>
+                <p>
+                    Interface que permite a comunicação e a troca de
+                    informações entre diferentes sistemas.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>API de previsão do tempo</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">04</span>
+                <span class="glossary-category">PROGRAMAÇÃO</span>
+                <h3>Algoritmo</h3>
+                <p>
+                    Sequência organizada de instruções utilizadas para
+                    resolver um problema ou executar uma tarefa.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>Passos para calcular uma média</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">05</span>
+                <span class="glossary-category">PROGRAMAÇÃO</span>
+                <h3>Variável</h3>
+                <p>
+                    Espaço utilizado para armazenar dados que podem ser
+                    acessados e modificados durante a execução.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>let nome = "Maria";</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">06</span>
+                <span class="glossary-category">PROGRAMAÇÃO</span>
+                <h3>Framework</h3>
+                <p>
+                    Estrutura que oferece ferramentas e recursos prontos
+                    para facilitar o desenvolvimento de aplicações.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>React e Angular</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">07</span>
+                <span class="glossary-category">BANCO DE DADOS</span>
+                <h3>SQL</h3>
+                <p>
+                    Linguagem utilizada para consultar, inserir, atualizar
+                    e excluir informações em bancos de dados relacionais.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>SELECT * FROM alunos;</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">08</span>
+                <span class="glossary-category">BANCO DE DADOS</span>
+                <h3>Banco de Dados</h3>
+                <p>
+                    Conjunto organizado de informações armazenadas
+                    para facilitar consultas, alterações e gerenciamento.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>MySQL e PostgreSQL</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">09</span>
+                <span class="glossary-category">DESENVOLVIMENTO</span>
+                <h3>Responsividade</h3>
+                <p>
+                    Capacidade de um site ou aplicação de se adaptar
+                    a diferentes tamanhos de telas e dispositivos.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>Media Queries no CSS</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">10</span>
+                <span class="glossary-category">FERRAMENTAS</span>
+                <h3>Git</h3>
+                <p>
+                    Sistema de controle de versão que permite acompanhar
+                    alterações realizadas nos arquivos de um projeto.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>git commit</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">11</span>
+                <span class="glossary-category">FERRAMENTAS</span>
+                <h3>GitHub</h3>
+                <p>
+                    Plataforma online utilizada para hospedar projetos,
+                    compartilhar códigos e colaborar com outros desenvolvedores.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>Repositórios de projetos</code>
+                </div>
+            </article>
+
+            <article class="glossary-card">
+                <span class="glossary-number">12</span>
+                <span class="glossary-category">INTERNET</span>
+                <h3>HTTP</h3>
+                <p>
+                    Protocolo utilizado na comunicação entre clientes
+                    e servidores na Web.
+                </p>
+                <div class="glossary-example">
+                    <strong>Exemplo:</strong>
+                    <code>GET, POST, PUT e DELETE</code>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="glossary-tip">
+            <span>💡</span>
+            <div>
+                <strong>Dica para estudantes</strong>
+                <p>
+                    Não tente apenas memorizar os conceitos.
+                    Pratique cada um deles criando pequenos projetos
+                    e experimentando os exemplos.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- FIM DO GLOSSÁRIO -->
+
+     
+<!-- PROJETOS EM DESTAQUE -->
+<section class="section" id="projetos">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">CRIE E COMPARTILHE</span>
+                <h2>Projetos em destaque</h2>
+                <p>Conheça ideias e projetos que podem inspirar sua jornada tecnológica.</p>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJETO 1 -->
+            <div class="project-card">
+
+                <div class="project-image project-blue">
+                    <span>&lt;DEV /&gt;</span>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">DESENVOLVIMENTO WEB</span>
+
+                    <h3>Portfólio pessoal</h3>
+
+                    <p>Um espaço digital para apresentar habilidades e projetos.</p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+
+                    <button class="project-button"
+                        onclick="abrirProjeto('portfolio')">
+                        Ver mais informações →
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROJETO 2 -->
+            <div class="project-card">
+
+                <div class="project-image project-purple">
+                    <span>{ SQL }</span>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">BANCO DE DADOS</span>
+
+                    <h3>Sistema de biblioteca</h3>
+
+                    <p>Organize livros, usuários e empréstimos.</p>
+
+                    <div class="project-tags">
+                        <span>SQL</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <button class="project-button"
+                        onclick="abrirProjeto('biblioteca')">
+                        Ver mais informações →
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROJETO 3 -->
+            <div class="project-card">
+
+                <div class="project-image project-green">
+                    <span>01 10 11</span>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">PROGRAMAÇÃO</span>
+
+                    <h3>Quiz interativo</h3>
+
+                    <p>Uma aplicação para testar conhecimentos de tecnologia.</p>
+
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                    </div>
+
+                   
+<button class="project-button" onclick="abrirQuiz()">
+    Iniciar quiz →
+</button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- JANELA DE INFORMAÇÕES -->
+<div class="project-modal" id="projectModal">
+
+    <div class="project-modal-content">
+
+        <button class="project-close" onclick="fecharProjeto()">×</button>
+
+        <span id="modalCategory" class="section-tag"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="modal-info-block">
+            <h3>🎯 Objetivo</h3>
+            <p id="modalObjective"></p>
+        </div>
+
+        <div class="modal-info-block">
+            <h3>⚙️ Funcionalidades</h3>
+            <ul id="modalFeatures"></ul>
+        </div>
+
+        <div class="modal-info-block">
+            <h3>💻 Tecnologias utilizadas</h3>
+            <div id="modalTechnologies" class="modal-tags"></div>
+        </div>
+
+        <button class="project-button modal-button"
+            onclick="fecharProjeto()">
+            Fechar informações
+        </button>
+
+    </div>
+</div>
+<!-- FIM DOS PROJETOS -->
+
+
+        <!-- EDITOR DE CÓDIGO -->
+<section class="section editor-section" id="editor">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">PRATIQUE NA PRÁTICA</span>
+                <h2>Editor de Código</h2>
+                <p>Escreva seus códigos e veja o resultado em tempo real.</p>
+            </div>
+        </div>
+
+        <div class="editor-container">
+
+            <div class="editor-header">
+                <span>DevHub Editor</span>
+                <button onclick="executarCodigo()">▶ Executar código</button>
+            </div>
+
+            <div class="editor-workspace">
+
+                <div class="editor-input">
+                    <label for="codigoHTML">HTML</label>
+                    <textarea id="codigoHTML" spellcheck="false"><h1>Olá, DevHub!</h1>
+<p>Meu primeiro código.</p></textarea>
+
+                    <label for="codigoCSS">CSS</label>
+                    <textarea id="codigoCSS" spellcheck="false">body {
+    font-family: Arial;
+    text-align: center;
+    background: #18243d;
+    color: white;
+}</textarea>
+
+                    <label for="codigoJS">JavaScript</label>
+                    <textarea id="codigoJS" spellcheck="false">console.log("Olá, mundo!");</textarea>
+                </div>
+
+                <div class="editor-output">
+                    <div class="output-header">Visualização</div>
+                    <iframe id="resultadoCodigo" title="Resultado do código"></iframe>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PERFIL DO ESTUDANTE -->
+<section class="section profile-section" id="perfil">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">ÁREA DO ESTUDANTE</span>
+                <h2>Meu perfil</h2>
+                <p>Gerencie suas informações e acompanhe sua evolução no DevHub.</p>
+            </div>
+        </div>
+
+        <!-- CABEÇALHO DO PERFIL -->
+        <div class="profile-banner">
+
+            <div class="profile-user">
+              
+<div class="profile-avatar-area">
+    <label for="profilePhotoInput" class="profile-avatar-upload">
+        <img id="profilePhotoPreview" src="" alt="Foto do perfil">
+        <span id="profileAvatarPlaceholder">👤</span>
+        <span class="profile-photo-edit">📷</span>
+    </label>
+
+    <input
+        type="file"
+        id="profilePhotoInput"
+        accept="image/png, image/jpeg, image/webp"
+        hidden
+    >
+</div>
+
+
+                <div class="profile-user-info">
+                    <span class="profile-welcome">BEM-VINDO(A) AO DEVHUB</span>
+                    <h2 id="profileName">Estudante Dev</h2>
+                    <p>Estudante de Desenvolvimento de Sistemas</p>
+                    <span class="profile-level" id="profileLevel">
+                        Nível Iniciante
+                    </span>
+                </div>
+            </div>
+
+            <button class="profile-edit-btn" onclick="editarPerfil()">
+                ✏️ Editar perfil
+            </button>
+
+        </div>
+
+        <!-- ESTATÍSTICAS -->
+        <div class="profile-stats">
+
+            <div class="profile-stat-card">
+                <span>📚</span>
+                <div>
+                    <strong id="profileCourses">0</strong>
+                    <small>Cursos concluídos</small>
+                </div>
+            </div>
+
+            <div class="profile-stat-card">
+                <span>🏆</span>
+                <div>
+                    <strong id="profileQuiz">0/10</strong>
+                    <small>Pontuação no quiz</small>
+                </div>
+            </div>
+
+            <div class="profile-stat-card">
+                <span>📈</span>
+                <div>
+                    <strong id="profileProgress">0%</strong>
+                    <small>Progresso geral</small>
+                </div>
+            </div>
+
+            <div class="profile-stat-card">
+                <span>🎯</span>
+                <div>
+                    <strong id="profileActivities">0</strong>
+                    <small>Atividades concluídas</small>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CONTEÚDO DO PERFIL -->
+        <div class="profile-content">
+
+            <!-- INFORMAÇÕES -->
+            <div class="profile-panel">
+                <div class="profile-panel-heading">
+                    <h3>👤 Informações pessoais</h3>
+                    <span>MEUS DADOS</span>
+                </div>
+
+                <div class="profile-detail">
+                    <small>Nome do estudante</small>
+                    <strong id="profileDetailName">Estudante Dev</strong>
+                </div>
+
+                <div class="profile-detail">
+                    <small>Curso</small>
+                    <strong>Desenvolvimento de Sistemas</strong>
+                </div>
+
+                <div class="profile-detail">
+                    <small>Plataforma</small>
+                    <strong>DevHub</strong>
+                </div>
+
+                <div class="profile-detail">
+                    <small>Objetivo</small>
+                    <strong>Aprender programação</strong>
+                </div>
+
+            </div>
+
+            <!-- EVOLUÇÃO -->
+            <div class="profile-panel">
+                <div class="profile-panel-heading">
+                    <h3>📊 Minha evolução</h3>
+                    <span>DESEMPENHO</span>
+                </div>
+
+                <div class="profile-evolution">
+                    <div class="evolution-info">
+                        <span>Progresso dos estudos</span>
+                        <strong id="profileEvolutionPercent">0%</strong>
+                    </div>
+
+                    <div class="evolution-bar">
+                        <div id="profileEvolutionBar"></div>
+                    </div>
+
+                    <p id="profileEvolutionMessage">
+                        Comece a estudar para acompanhar sua evolução!
+                    </p>
+                </div>
+
+                <div class="profile-achievements">
+                    <h4>Minhas conquistas</h4>
+
+                    <div class="achievement-list">
+                        <div class="achievement" id="achievementFirst">
+                            <span>🚀</span>
+                            <div>
+                                <strong>Primeiros passos</strong>
+                                <small>Conclua seu primeiro curso</small>
+                            </div>
+                        </div>
+
+                        <div class="achievement" id="achievementQuiz">
+                            <span>🧠</span>
+                            <div>
+                                <strong>Mestre do conhecimento</strong>
+                                <small>Finalize o quiz</small>
+                            </div>
+                        </div>
+
+                        <div class="achievement" id="achievementFive">
+                            <span>⭐</span>
+                            <div>
+                                <strong>Desenvolvedor dedicado</strong>
+                                <small>Conclua os cinco cursos</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- RANKING DE ESTUDANTES -->
+<section class="section ranking-section" id="ranking">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">QUADRO DE DESTAQUES</span>
+                <h2>Ranking de estudantes</h2>
+                <p>Descubra quem está se destacando na jornada de programação.</p>
+            </div>
+        </div>
+
+        <!-- DESTAQUES -->
+        <div class="ranking-podium">
+
+            <div class="podium-card second-place">
+                <span class="podium-medal">🥈</span>
+                <div class="podium-avatar">👩‍💻</div>
+                <h3>Mariana Costa</h3>
+                <p>Desenvolvedora em formação</p>
+                <strong>850 XP</strong>
+                <div class="podium-base">2º LUGAR</div>
+            </div>
+
+            <div class="podium-card first-place">
+                <span class="podium-medal">👑</span>
+                <div class="podium-avatar">👨‍💻</div>
+                <h3>Lucas Oliveira</h3>
+                <p>Destaque da plataforma</p>
+                <strong>980 XP</strong>
+                <div class="podium-base">1º LUGAR</div>
+            </div>
+
+            <div class="podium-card third-place">
+                <span class="podium-medal">🥉</span>
+                <div class="podium-avatar">🧑‍💻</div>
+                <h3>Pedro Henrique</h3>
+                <p>Estudante dedicado</p>
+                <strong>790 XP</strong>
+                <div class="podium-base">3º LUGAR</div>
+            </div>
+
+        </div>
+
+        <!-- TABELA DE CLASSIFICAÇÃO -->
+        <div class="ranking-table-container">
+
+            <div class="ranking-table-header">
+                <div>
+                    <h3>Classificação geral</h3>
+                    <p>Estudantes com melhor desempenho</p>
+                </div>
+
+                <span class="ranking-period">TEMPORADA ATUAL</span>
+            </div>
+
+            <div class="ranking-table">
+
+                <div class="ranking-row ranking-table-title">
+                    <span>Posição</span>
+                    <span>Estudante</span>
+                    <span>Nível</span>
+                    <span>Pontos</span>
+                </div>
+
+                <div class="ranking-row">
+                    <span class="ranking-position">01</span>
+                    <div class="ranking-student">
+                        <span class="student-avatar">👨‍💻</span>
+                        <strong>Lucas Oliveira</strong>
+                    </div>
+                    <span class="ranking-level">Avançado</span>
+                    <strong class="ranking-points">980 XP</strong>
+                </div>
+
+                <div class="ranking-row">
+                    <span class="ranking-position">02</span>
+                    <div class="ranking-student">
+                        <span class="student-avatar">👩‍💻</span>
+                        <strong>Mariana Costa</strong>
+                    </div>
+                    <span class="ranking-level">Intermediário</span>
+                    <strong class="ranking-points">850 XP</strong>
+                </div>
+
+                <div class="ranking-row">
+                    <span class="ranking-position">03</span>
+                    <div class="ranking-student">
+                        <span class="student-avatar">🧑‍💻</span>
+                        <strong>Pedro Henrique</strong>
+                    </div>
+                    <span class="ranking-level">Intermediário</span>
+                    <strong class="ranking-points">790 XP</strong>
+                </div>
+
+                <div class="ranking-row">
+                    <span class="ranking-position">04</span>
+                    <div class="ranking-student">
+                        <span class="student-avatar">👩‍🎓</span>
+                        <strong>Juliana Santos</strong>
+                    </div>
+                    <span class="ranking-level">Iniciante</span>
+                    <strong class="ranking-points">650 XP</strong>
+                </div>
+
+                <div class="ranking-row">
+                    <span class="ranking-position">05</span>
+                    <div class="ranking-student">
+                        <span class="student-avatar">👨‍🎓</span>
+                        <strong>Gabriel Lima</strong>
+                    </div>
+                    <span class="ranking-level">Iniciante</span>
+                    <strong class="ranking-points">520 XP</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- POSIÇÃO DO ESTUDANTE -->
+        <div class="my-ranking">
+            <div class="my-ranking-icon">🎯</div>
+
+            <div>
+                <strong>Minha classificação</strong>
+                <p>Continue estudando para subir no ranking!</p>
+            </div>
+
+            <span id="myRankingPosition">Não classificado</span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- SOBRE -->
+
+        <section class="about-section" id="sobre">
+
+            <div class="container about-content">
+
+                <div>
+                    <span class="section-tag">SOBRE O DEVHUB</span>
+
+                    <h2>
+                        Conhecimento é o primeiro passo
+                        para criar o futuro.
+                    </h2>
+                </div>
+
+                <p>
+                    O DevHub é uma plataforma educacional criada
+                    para reunir conteúdos, desafios e informações
+                    sobre Desenvolvimento de Sistemas.
+
+                    Nosso objetivo é tornar o aprendizado de
+                    tecnologia mais acessível, organizado
+                    e interessante.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- FLASHCARDS -->
+<section class="section flashcards-section" id="flashcards">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">APRENDA E REVISE</span>
+                <h2>Flashcards</h2>
+                <p>Teste seus conhecimentos com cartões interativos de programação.</p>
+            </div>
+        </div>
+
+        <div class="flashcards-categories">
+            <button class="category-btn active"
+                onclick="selecionarCategoria('html', this)">HTML</button>
+
+            <button class="category-btn"
+                onclick="selecionarCategoria('css', this)">CSS</button>
+
+            <button class="category-btn"
+                onclick="selecionarCategoria('javascript', this)">JavaScript</button>
+
+            <button class="category-btn"
+                onclick="selecionarCategoria('sql', this)">SQL</button>
+        </div>
+
+        <div class="flashcard-info">
+            <span id="flashcardCategory">HTML</span>
+            <span id="flashcardCounter">1 / 5</span>
+        </div>
+
+        <div class="flashcard" id="flashcard"
+            onclick="virarFlashcard()">
+
+            <div class="flashcard-inner">
+
+                <div class="flashcard-front">
+                    <span class="flashcard-icon">💡</span>
+                    <small>PERGUNTA</small>
+                    <h3 id="flashcardQuestion">
+                        O que significa HTML?
+                    </h3>
+                    <p>Clique no cartão para revelar a resposta</p>
+                </div>
+
+                <div class="flashcard-back">
+                    <span class="flashcard-icon">✅</span>
+                    <small>RESPOSTA</small>
+                    <h3 id="flashcardAnswer">
+                        HyperText Markup Language.
+                    </h3>
+                    <p>Continue estudando!</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="flashcard-controls">
+            <button onclick="flashcardAnterior()">← Anterior</button>
+            <button onclick="virarFlashcard()">Virar cartão</button>
+            <button onclick="proximoFlashcard()">Próximo →</button>
+        </div>
+
+        <div class="flashcard-progress">
+            <div class="flashcard-progress-bar">
+                <div id="flashcardProgress"></div>
+            </div>
+            <p id="flashcardMessage">Você está no primeiro cartão!</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DESAFIO DO DIA -->
+<section class="section daily-challenge-section" id="desafio-dia">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">TESTE SEUS CONHECIMENTOS</span>
+                <h2>Desafio do Dia</h2>
+                <p>Resolva 15 questões e conquiste XP!</p>
+            </div>
+        </div>
+
+        <div class="daily-challenge-card">
+
+            <div class="daily-challenge-top">
+                <span class="challenge-label">🔥 DESAFIO DIÁRIO</span>
+                <span class="challenge-difficulty" id="challenge-difficulty">
+                    FÁCIL
+                </span>
+            </div>
+
+            <div class="daily-challenge-content">
+
+                <div class="daily-challenge-icon">💻</div>
+
+                <span class="challenge-topic" id="challenge-topic">HTML</span>
+
+                <p class="daily-counter" id="dailyCounter">
+                    Questão 1 de 15
+                </p>
+
+                <h3 id="dailyQuestion">Carregando questão...</h3>
+
+                <div class="daily-options" id="dailyOptions"></div>
+
+                <p id="dailyFeedback">
+                    Escolha uma alternativa para responder.
+                </p>
+
+                <button
+                    type="button"
+                    class="daily-submit"
+                    id="dailyNext"
+                    onclick="proximaQuestaoDesafio()"
+                    hidden>
+                    Próxima questão →
+                </button>
+
+                <div class="daily-result" id="dailyResult" hidden>
+                    <div class="daily-result-icon">🏆</div>
+                    <h3>Desafio concluído!</h3>
+                    <p id="dailyResultScore"></p>
+                    <strong id="dailyResultXP"></strong>
+                    <p id="dailyResultMessage"></p>
+                    <span class="daily-tomorrow">
+                        🔒 Um novo desafio estará disponível amanhã.
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="daily-challenge-footer">
+                <span>🏆 50 XP por acerto</span>
+                <span>📚 15 questões</span>
+            </div>
+
+            <div class="daily-progress-container">
+                <div class="daily-progress-bar">
+                    <div id="dailyProgress"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- FIM DO DESAFIO DO DIA -->
+
+
+<!-- ENCONTRE O ERRO -->
+<section class="section error-game-section" id="encontre-erro">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">LABORATÓRIO DE PROGRAMAÇÃO</span>
+                <h2>Encontre o Erro</h2>
+                <p>Analise o código, encontre o problema e teste seus conhecimentos!</p>
+            </div>
+        </div>
+
+        <div class="error-game-card">
+
+            <div class="error-game-header">
+                <span>🧩 DESAFIO DE CÓDIGO</span>
+                <span id="errorLevel">NÍVEL FÁCIL</span>
+            </div>
+
+            <div class="error-game-info">
+                <span id="errorLanguage">HTML</span>
+                <span id="errorCounter">Questão 1 de 10</span>
+                <span id="errorPoints">0 XP</span>
+            </div>
+
+            <h3 id="errorQuestion">
+                Carregando desafio...
+            </h3>
+
+            <div class="error-code-box">
+                <div class="error-code-top">
+                    <div class="code-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span id="errorFileName">index.html</span>
+                </div>
+
+                <pre><code id="errorCode"></code></pre>
+            </div>
+
+            <h4 class="error-options-title">
+                Qual é o erro nesse código?
+            </h4>
+
+            <div id="errorOptions" class="error-options"></div>
+
+            <div id="errorFeedback" class="error-feedback">
+                Escolha uma alternativa para responder.
+            </div>
+
+            <button
+                type="button"
+                id="errorNext"
+                class="error-next-button"
+                onclick="proximoErro()"
+                hidden>
+                Próximo desafio →
+            </button>
+
+            <div id="errorResult" class="error-result" hidden>
+                <div class="error-result-icon">🏆</div>
+                <h3>Laboratório concluído!</h3>
+                <p id="errorFinalScore"></p>
+                <strong id="errorFinalXP"></strong>
+                <p id="errorFinalMessage"></p>
+
+                <button
+                    type="button"
+                    class="error-restart-button"
+                    onclick="reiniciarErros()">
+                    Jogar novamente
+                </button>
+            </div>
+
+            <div class="error-game-progress">
+                <div id="errorProgress"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FIM ENCONTRE O ERRO -->
+
+
+<!-- BATALHA DE CONHECIMENTOS -->
+<section class="section battle-section" id="batalha">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">COMPETIÇÃO DE PROGRAMAÇÃO</span>
+                <h2>Batalha de Conhecimentos</h2>
+                <p>Teste suas habilidades e vença o desafio!</p>
+            </div>
+        </div>
+
+        <div class="battle-card">
+
+            <div class="battle-heading">
+                <span>⚔️ ARENA DEVHUB</span>
+                <span class="battle-status" id="battleStatus">AGUARDANDO</span>
+            </div>
+
+            <!-- PLACAR -->
+            <div class="battle-scoreboard">
+
+                <div class="battle-player">
+                    <div class="battle-avatar">👩‍💻</div>
+                    <h3>Você</h3>
+                    <strong id="playerScore">0</strong>
+                    <span>pontos</span>
+                </div>
+
+                <div class="battle-versus">VS</div>
+
+                <div class="battle-player">
+                    <div class="battle-avatar">🤖</div>
+                    <h3>DevBot</h3>
+                    <strong id="botScore">0</strong>
+                    <span>pontos</span>
+                </div>
+
+            </div>
+
+            <div class="battle-info">
+                <span id="battleRound">Rodada 1 de 10</span>
+                <span id="battleTopic">HTML</span>
+            </div>
+
+            <!-- ÁREA DA PERGUNTA -->
+            <div id="battleGame">
+
+                <h3 id="battleQuestion">
+                    Prepare-se para a batalha!
+                </h3>
+
+                <div id="battleOptions" class="battle-options"></div>
+
+                <p id="battleFeedback">
+                    Escolha uma alternativa para responder.
+                </p>
+
+                <button
+                    type="button"
+                    id="battleNext"
+                    class="battle-button"
+                    onclick="proximaRodadaBatalha()"
+                    hidden>
+                    Próxima rodada →
+                </button>
+
+            </div>
+
+            <!-- RESULTADO -->
+            <div id="battleResult" class="battle-result" hidden>
+
+                <div class="battle-trophy">🏆</div>
+
+                <h3 id="battleWinner">Batalha finalizada!</h3>
+
+                <p id="battleFinalScore"></p>
+
+                <strong id="battleReward"></strong>
+
+                <p id="battleFinalMessage"></p>
+
+                <button
+                    type="button"
+                    class="battle-button"
+                    onclick="iniciarBatalha()">
+                    Jogar novamente
+                </button>
+
+            </div>
+
+            <!-- PROGRESSO -->
+            <div class="battle-progress-container">
+                <div id="battleProgress"></div>
+            </div>
+
+            <div class="battle-footer">
+                <span>🧠 10 rodadas</span>
+                <span>🏆 10 pontos por acerto</span>
+                <span>⚡ Ganhe XP</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FIM BATALHA -->
+
+
+<!-- ESTATÍSTICAS DETALHADAS -->
+<section class="section stats-section" id="estatisticas">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">SEU DESEMPENHO</span>
+                <h2>Estatísticas detalhadas</h2>
+                <p>Acompanhe sua evolução e descubra o quanto já aprendeu.</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon">⚡</div>
+                <span>XP acumulado</span>
+                <h3 id="statsXP">0</h3>
+                <small>Pontos conquistados</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <span>Atividades realizadas</span>
+                <h3 id="statsAtividades">0</h3>
+                <small>Desafios e exercícios</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <span>Respostas corretas</span>
+                <h3 id="statsAcertos">0</h3>
+                <small>Total de acertos</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">📈</div>
+                <span>Taxa de acertos</span>
+                <h3 id="statsTaxa">0%</h3>
+                <small>Seu aproveitamento</small>
+            </div>
+
+        </div>
+
+        <div class="stats-details">
+
+            <div class="stats-panel">
+                <h3>📊 Desempenho geral</h3>
+
+                <div class="stats-progress-info">
+                    <span>Taxa de acertos</span>
+                    <strong id="statsTaxaTexto">0%</strong>
+                </div>
+
+                <div class="stats-progress-bar">
+                    <div id="statsBarra"></div>
+                </div>
+
+                <p id="statsMensagem">Comece a resolver atividades para acompanhar seu desempenho!</p>
+            </div>
+
+            <div class="stats-panel">
+                <h3>🏆 Resumo da jornada</h3>
+
+                <div class="stats-summary">
+                    <div>
+                        <span>Desafios respondidos</span>
+                        <strong id="statsDesafios">0</strong>
+                    </div>
+
+                    <div>
+                        <span>Erros registrados</span>
+                        <strong id="statsErros">0</strong>
+                    </div>
+
+                    <div>
+                        <span>Cursos registrados</span>
+                        <strong id="statsCursos">0</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="stats-panel stats-history">
+            <h3>🕒 Histórico de atividades</h3>
+            <div id="statsHistorico">
+                <p>Nenhuma atividade registrada ainda.</p>
+            </div>
+        </div>
+
+        <button class="stats-refresh" onclick="atualizarEstatisticas()">
+            Atualizar estatísticas ↻
+        </button>
+
+    </div>
+</section>
+<!-- FIM ESTATÍSTICAS -->
+
+
+<!-- QUIZ INTERATIVO -->
+<div class="project-modal" id="quizModal">
+    <div class="project-modal-content">
+
+        <button class="project-close" onclick="fecharQuiz()">×</button>
+
+        <span class="section-tag">DESAFIO DEVHUB</span>
+        <h2>Quiz de Programação</h2>
+
+        <div id="quizArea">
+            <div class="quiz-info">
+                <span id="quizNumero">Pergunta 1 de 5</span>
+                <span id="quizPontos">0 pontos</span>
+            </div>
+
+            <div class="quiz-barra">
+                <div id="quizProgresso"></div>
+            </div>
+
+            <h3 id="quizPergunta"></h3>
+
+            <div id="quizAlternativas"></div>
+
+            <p id="quizFeedback">
+                Escolha uma alternativa para responder.
+            </p>
+
+            <button id="quizProximo" class="project-button"
+                onclick="proximaPergunta()" hidden>
+                Próxima pergunta →
+            </button>
+        </div>
+
+        <div id="quizResultado" hidden>
+            <h2>🏆 Quiz concluído!</h2>
+            <h3 id="quizPontuacaoFinal"></h3>
+            <p id="quizMensagemFinal"></p>
+
+            <button class="project-button" onclick="reiniciarQuiz()">
+                Jogar novamente
+            </button>
+        </div>
+
+    </div>
+</div>
+<!-- FIM QUIZ -->
+
+
+<!-- COMUNIDADE DEVHUB -->
+<section class="section community-section" id="comunidade">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">CONECTE-SE E COMPARTILHE</span>
+                <h2>Comunidade DevHub</h2>
+                <p>Compartilhe ideias, tire dúvidas e evolua junto com outros estudantes.</p>
+            </div>
+        </div>
+
+        <!-- ESTATÍSTICAS DA COMUNIDADE -->
+        <div class="community-stats">
+
+            <div class="community-stat">
+                <span>📝</span>
+                <strong id="communityTotalPosts">0</strong>
+                <small>Publicações</small>
+            </div>
+
+            <div class="community-stat">
+                <span>❤️</span>
+                <strong id="communityTotalLikes">0</strong>
+                <small>Curtidas</small>
+            </div>
+
+            <div class="community-stat">
+                <span>💬</span>
+                <strong id="communityTotalDoubts">0</strong>
+                <small>Dúvidas compartilhadas</small>
+            </div>
+
+        </div>
+
+        <!-- CRIAR PUBLICAÇÃO -->
+        <div class="community-create">
+
+            <div class="community-create-header">
+                <span class="community-avatar">👤</span>
+                <div>
+                    <h3>Compartilhe com a comunidade</h3>
+                    <p>O que você está aprendendo hoje?</p>
+                </div>
+            </div>
+
+            <input
+                type="text"
+                id="communityAuthor"
+                placeholder="Seu nome"
+                maxlength="30"
+            >
+
+            <select id="communityCategory">
+                <option value="Dúvidas">❓ Dúvidas</option>
+                <option value="Projetos">💻 Projetos</option>
+                <option value="Dicas">💡 Dicas</option>
+                <option value="Conquistas">🏆 Conquistas</option>
+            </select>
+
+            <textarea
+                id="communityText"
+                placeholder="Escreva sua publicação..."
+                maxlength="500"
+                rows="4"
+            ></textarea>
+
+            <div class="community-create-footer">
+                <small>Máximo de 500 caracteres</small>
+
+                <button onclick="publicarNaComunidade()">
+                    Publicar →
+                </button>
+            </div>
+
+            <p id="communityMessage"></p>
+
+        </div>
+
+        <!-- FILTROS -->
+        <div class="community-feed-header">
+            <div>
+                <h3>Feed da comunidade</h3>
+                <p>Acompanhe as publicações dos estudantes.</p>
+            </div>
+
+            <select id="communityFilter" onchange="filtrarComunidade()">
+                <option value="Todas">Todas as publicações</option>
+                <option value="Dúvidas">Dúvidas</option>
+                <option value="Projetos">Projetos</option>
+                <option value="Dicas">Dicas</option>
+                <option value="Conquistas">Conquistas</option>
+            </select>
+        </div>
+
+        <!-- PUBLICAÇÕES -->
+        <div id="communityFeed" class="community-feed">
+            <p class="community-empty">
+                Ainda não existem publicações. Seja o primeiro a compartilhar!
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- FIM COMUNIDADE DEVHUB -->
+
+
+<!-- SALA DE ESTUDOS -->
+<section class="section study-section" id="salas-estudo">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">APRENDA EM CONJUNTO</span>
+                <h2>Sala de Estudos</h2>
+                <p>Escolha uma área, estude e compartilhe suas dúvidas.</p>
+            </div>
+        </div>
+
+        <!-- PESQUISA -->
+        <div class="study-search">
+            <input
+                type="text"
+                id="studySearch"
+                placeholder="Pesquisar uma sala..."
+                oninput="filtrarSalas()"
+            >
+        </div>
+
+        <!-- SALAS -->
+        <div class="study-rooms" id="studyRooms">
+
+            <article class="study-room" data-name="html estrutura web">
+                <div class="study-room-icon html-icon">HTML</div>
+                <span class="study-level">INICIANTE</span>
+                <h3>Sala HTML</h3>
+                <p>Aprenda a criar a estrutura de páginas e sites.</p>
+                <div class="study-room-info">
+                    <span>📚 Estrutura Web</span>
+                    <span>👥 12 participantes</span>
+                </div>
+                <button onclick="entrarNaSala('HTML')">
+                    Entrar na sala →
+                </button>
+            </article>
+
+            <article class="study-room" data-name="css estilo design">
+                <div class="study-room-icon css-icon">CSS</div>
+                <span class="study-level">INICIANTE</span>
+                <h3>Sala CSS</h3>
+                <p>Explore cores, layouts, animações e estilos.</p>
+                <div class="study-room-info">
+                    <span>🎨 Estilização</span>
+                    <span>👥 9 participantes</span>
+                </div>
+                <button onclick="entrarNaSala('CSS')">
+                    Entrar na sala →
+                </button>
+            </article>
+
+            <article class="study-room" data-name="javascript programação">
+                <div class="study-room-icon js-icon">JS</div>
+                <span class="study-level">INTERMEDIÁRIO</span>
+                <h3>Sala JavaScript</h3>
+                <p>Pratique lógica, funções e interatividade.</p>
+                <div class="study-room-info">
+                    <span>⚡ Programação</span>
+                    <span>👥 15 participantes</span>
+                </div>
+                <button onclick="entrarNaSala('JavaScript')">
+                    Entrar na sala →
+                </button>
+            </article>
+
+            <article class="study-room" data-name="python lógica programação">
+                <div class="study-room-icon python-icon">PY</div>
+                <span class="study-level">INICIANTE</span>
+                <h3>Sala Python</h3>
+                <p>Estude lógica de programação e automação.</p>
+                <div class="study-room-info">
+                    <span>🐍 Lógica</span>
+                    <span>👥 8 participantes</span>
+                </div>
+                <button onclick="entrarNaSala('Python')">
+                    Entrar na sala →
+                </button>
+            </article>
+
+            <article class="study-room" data-name="sql banco de dados">
+                <div class="study-room-icon sql-icon">SQL</div>
+                <span class="study-level">INTERMEDIÁRIO</span>
+                <h3>Sala SQL</h3>
+                <p>Aprenda consultas, tabelas e banco de dados.</p>
+                <div class="study-room-info">
+                    <span>🗄️ Banco de dados</span>
+                    <span>👥 11 participantes</span>
+                </div>
+                <button onclick="entrarNaSala('SQL')">
+                    Entrar na sala →
+                </button>
+            </article>
+
+        </div>
+
+        <p id="studyNoResults" hidden>
+            Nenhuma sala encontrada.
+        </p>
+
+        <!-- ÁREA DA SALA -->
+        <div class="study-chat" id="studyChat" hidden>
+
+            <div class="study-chat-header">
+                <div>
+                    <span class="section-tag">SALA SELECIONADA</span>
+                    <h2 id="studyRoomTitle">Sala HTML</h2>
+                    <p id="studyRoomDescription"></p>
+                </div>
+
+                <button class="study-back" onclick="sairDaSala()">
+                    ← Voltar às salas
+                </button>
+            </div>
+
+            <!-- CONTEÚDO DE APOIO -->
+            <div class="study-material">
+                <h3>📖 Conteúdo para estudar</h3>
+                <p id="studyMaterialText"></p>
+                <ul id="studyMaterialList"></ul>
+            </div>
+
+            <!-- MURAL -->
+            <div class="study-discussion">
+                <h3>💬 Mural de estudos</h3>
+                <p>Compartilhe dúvidas, dicas e conhecimentos.</p>
+
+                <input
+                    type="text"
+                    id="studyStudentName"
+                    placeholder="Seu nome"
+                    maxlength="30"
+                >
+
+                <textarea
+                    id="studyMessage"
+                    rows="3"
+                    maxlength="400"
+                    placeholder="Escreva uma dúvida ou compartilhe uma dica..."
+                ></textarea>
+
+                <button onclick="enviarMensagemSala()">
+                    Publicar mensagem →
+                </button>
+
+                <p id="studyFeedback"></p>
+
+                <div id="studyMessages" class="study-messages"></div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- FIM SALA DE ESTUDOS -->
+
+
+<!-- TUTOR DE PROGRAMAÇÃO -->
+<section class="section tutor-section" id="tutor-programacao">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">SEU ASSISTENTE DE ESTUDOS</span>
+                <h2>Tutor de Programação</h2>
+                <p>Tire dúvidas, aprenda conceitos e pratique programação.</p>
+            </div>
+        </div>
+
+        <div class="tutor-container">
+
+            <div class="tutor-header">
+                <div class="tutor-avatar">🤖</div>
+                <div>
+                    <h3>DevBot</h3>
+                    <span>Assistente de programação</span>
+                </div>
+                <span class="tutor-status">● Disponível</span>
+            </div>
+
+            <div class="tutor-welcome">
+                <h3>Olá! Como posso ajudar?</h3>
+                <p>Escolha uma linguagem e envie sua dúvida.</p>
+            </div>
+
+            <label for="tutorLanguage">Linguagem de programação</label>
+            <select id="tutorLanguage">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="SQL">SQL</option>
+            </select>
+
+            <div class="tutor-suggestions">
+                <span>Sugestões:</span>
+                <button onclick="perguntarTutor('O que são variáveis?')">
+                    Variáveis
+                </button>
+                <button onclick="perguntarTutor('Explique funções')">
+                    Funções
+                </button>
+                <button onclick="perguntarTutor('O que são condicionais?')">
+                    Condicionais
+                </button>
+            </div>
+
+            <div class="tutor-chat" id="tutorChat" aria-live="polite">
+                <div class="tutor-message bot">
+                    <strong>DevBot</strong>
+                    <p>Olá! Sou seu tutor de programação. Escolha uma linguagem e faça sua primeira pergunta! 🚀</p>
+                </div>
+            </div>
+
+            <div class="tutor-input-area">
+                <textarea
+                    id="tutorQuestion"
+                    placeholder="Digite sua dúvida aqui..."
+                    rows="2"
+                    maxlength="500"
+                ></textarea>
+
+                <button onclick="enviarPerguntaTutor()">
+                    Enviar ➤
+                </button>
+            </div>
+
+            <p class="tutor-note">
+                💡 Dica: seja específico na sua pergunta para encontrar uma explicação mais útil.
+            </p>
+
+        </div>
+    </div>
+</section>
+<!-- FIM TUTOR DE PROGRAMAÇÃO -->
+
+
+<!-- ENVIO DE PROJETOS -->
+<section class="section submission-section" id="envio-projetos">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag">MOSTRE O QUE VOCÊ CRIOU</span>
+                <h2>Envio de Projetos</h2>
+                <p>Compartilhe suas criações e acompanhe seus trabalhos.</p>
+            </div>
+        </div>
+
+        <!-- FORMULÁRIO -->
+        <div class="project-form-card">
+
+            <div class="project-form-header">
+                <div class="project-form-icon">🚀</div>
+                <div>
+                    <h3>Cadastrar novo projeto</h3>
+                    <p>Preencha as informações do seu trabalho.</p>
+                </div>
+            </div>
+
+            <form id="projectForm">
+
+                <div class="project-form-grid">
+
+                    <div class="project-field">
+                        <label for="projectName">Nome do projeto *</label>
+                        <input
+                            type="text"
+                            id="projectName"
+                            placeholder="Ex: Meu primeiro site"
+                            maxlength="60"
+                            required
+                        >
+                    </div>
+
+                    <div class="project-field">
+                        <label for="projectAuthor">Nome do estudante *</label>
+                        <input
+                            type="text"
+                            id="projectAuthor"
+                            placeholder="Seu nome"
+                            maxlength="40"
+                            required
+                        >
+                    </div>
+
+                    <div class="project-field">
+                        <label for="projectTechnology">Tecnologia utilizada *</label>
+                        <select id="projectTechnology" required>
+                            <option value="">Selecione uma tecnologia</option>
+                            <option>HTML</option>
+                            <option>CSS</option>
+                            <option>JavaScript</option>
+                            <option>Python</option>
+                            <option>SQL</option>
+                            <option>Java</option>
+                            <option>React</option>
+                            <option>Outra</option>
+                        </select>
+                    </div>
+
+                    <div class="project-field">
+                        <label for="projectCategory">Categoria *</label>
+                        <select id="projectCategory" required>
+                            <option value="">Selecione uma categoria</option>
+                            <option>Desenvolvimento Web</option>
+                            <option>Banco de Dados</option>
+                            <option>Aplicativo</option>
+                            <option>Jogo</option>
+                            <option>Projeto Escolar</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="project-field">
+                    <label for="projectDescription">Descrição do projeto *</label>
+                    <textarea
+                        id="projectDescription"
+                        rows="4"
+                        maxlength="500"
+                        placeholder="Explique o objetivo e como seu projeto funciona..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="project-field">
+                    <label for="projectLink">Link do projeto (opcional)</label>
+                    <input
+                        type="url"
+                        id="projectLink"
+                        placeholder="https://github.com/seuusuario/projeto"
+                    >
+                </div>
+
+                <div class="project-field">
+                    <label for="projectFile">Anexar arquivo (opcional)</label>
+                    <input
+                        type="file"
+                        id="projectFile"
+                        accept=".zip,.pdf,.html,.css,.js,.py,.sql,.txt"
+                    >
+                    <small>Formatos permitidos: ZIP, PDF, HTML, CSS, JS, PY, SQL e TXT.</small>
+                </div>
+
+                <button type="submit" class="project-submit-button">
+                    🚀 Cadastrar projeto
+                </button>
+
+                <p id="projectFeedback" class="project-feedback" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+        <!-- PROJETOS CADASTRADOS -->
+        <div class="submitted-projects">
+            <div class="submitted-heading">
+                <div>
+                    <span class="section-tag">PORTFÓLIO DOS ESTUDANTES</span>
+                    <h3>Projetos cadastrados</h3>
+                </div>
+
+                <span id="projectTotal" class="project-total">0 projetos</span>
+            </div>
+
+            <div id="submittedProjects" class="submitted-projects-grid">
+                <p class="project-empty">
+                    Nenhum projeto cadastrado ainda. Seja o primeiro! ✨
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- FIM ENVIO DE PROJETOS -->
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                Dev<span>Hub</span>
+            </a>
+
+            <p>
+                Aprenda, pratique e construa seu futuro.
+            </p>
+
+            <span>© 2026 DevHub. Projeto educacional.</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JANELA DO QUIZ -->
+
+    <div class="modal" id="quizModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" onclick="fecharQuiz()">
+                ×
+            </button>
+
+            <div id="quizArea">
+
+                <span class="section-tag">QUIZ DEVHUB</span>
+
+                <h2>Prepare-se para o desafio!</h2>
+
+                <p>
+                    Teste seus conhecimentos em Desenvolvimento
+                    de Sistemas.
+                </p>
+
+                <button class="btn-primary" onclick="responderQuiz()">
+                    Iniciar perguntas →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
